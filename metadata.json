@@ -1,0 +1,6 @@
+{
+  "name": "Boutique Haute Couture",
+  "description": "An curated selection of archival silhouettes and modern draping, designed for the quiet intensity of the night.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
